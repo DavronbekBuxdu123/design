@@ -1,0 +1,1 @@
+import type {Metadata} from 'next';import './globals.css';export const metadata:Metadata={title:'SafeVision | Центр безопасности',description:'AI-помощник специалиста по охране труда'};export default function Layout({children}:{children:React.ReactNode}){return <html lang="ru"><body>{children}</body></html>}
